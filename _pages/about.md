@@ -2,7 +2,7 @@
 layout: about
 title: Home
 permalink: /
-subtitle: Theoretical physicist · PhD candidate @ <a href='https://liq.ulb.be'>LIQ - ULB</a> & <a href='https://www.ipht.fr'>IPhT - UPSaclay</a>
+subtitle: Theoretical Physicist · PhD Candidate @ <a href='https://liq.ulb.be'>LIQ - ULB</a> & <a href='https://www.ipht.fr'>IPhT - UPSaclay</a>
 
 profile:
   align: right
