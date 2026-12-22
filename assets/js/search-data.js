@@ -37,6 +37,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/outreach/";
           },
+        },{id: "nav-notes",
+          title: "Notes",
+          description: "Notes and slides from my studies, with the code that goes with them.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/notes/";
+          },
         },{id: "nav-resources",
           title: "Resources",
           description: "Books, lecture notes, software and blogs I keep going back to, mostly on quantum information.",
