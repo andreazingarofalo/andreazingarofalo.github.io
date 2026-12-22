@@ -6,6 +6,7 @@ cv:
   sections:
     Education:
       - institution: Université libre de Bruxelles & Université Paris-Saclay
+        logos: [ulb.svg, paris-saclay.svg]
         area: Quantum Information Theory
         degree: PhD in Theoretical Physics
         start_date: 2025-09
@@ -17,6 +18,7 @@ cv:
           - "Advisors: Prof. S. Pironio (ULB) & Prof. J.-D. Bancal (IPhT)"
 
       - institution: Advanced School ISUFI (Excellence Program)
+        logos: [isufi.svg]
         area: Natural Sciences
         degree: Diploma di Licenza
         start_date: 2020-09
@@ -26,6 +28,7 @@ cv:
           - "70/70 cum laude"
 
       - institution: École normale supérieure
+        logos: [ens.png]
         area: "Master ICFP M2, Theoretical Physics track"
         degree: Exchange Program
         start_date: 2024-09
@@ -33,6 +36,7 @@ cv:
         location: Paris, France
 
       - institution: University of Salento
+        logos: [unisalento.svg]
         degree: MSc in Theoretical Physics
         start_date: 2023-09
         end_date: 2025-07
@@ -43,6 +47,7 @@ cv:
           - "Advisors: Prof. L. Martina & Prof. J.-D. Bancal"
 
       - institution: University of Salento
+        logos: [unisalento.svg]
         degree: BSc in Physics
         start_date: 2020-09
         end_date: 2023-07
@@ -54,6 +59,7 @@ cv:
 
     Experience:
       - company: "Laboratoire d'Information Quantique - Université libre de Bruxelles"
+        logos: [liq.svg]
         position: Doctoral Researcher
         start_date: 2025-09
         end_date: present
@@ -63,6 +69,7 @@ cv:
           - "Supervisor: Dr. S. Pironio"
 
       - company: "Institut de Physique Théorique - CEA Paris-Saclay"
+        logos: [ipht.png]
         position: Visiting PhD Student
         start_date: 2025-10
         end_date: 2026-02
@@ -72,6 +79,7 @@ cv:
           - "Supervisor: Prof. J.-D. Bancal"
 
       - company: Mindrift
+        logos: [mindrift.png]
         position: AI Model Training Specialist (Physics)
         start_date: 2025-11
         end_date: present
@@ -81,6 +89,7 @@ cv:
           - Look for recurring mistakes in the outputs, so that the models can be improved
 
       - company: "Institut de Physique Théorique - CEA Paris-Saclay"
+        logos: [ipht.png]
         position: Research Intern
         start_date: 2025-03
         end_date: 2025-07
@@ -91,6 +100,7 @@ cv:
           - "Supervisor: Prof. J.-D. Bancal"
 
       - company: "Mathematical Physics Group - University of Salento"
+        logos: [unisalento.svg]
         position: Research Intern
         start_date: 2024-03
         end_date: 2024-07

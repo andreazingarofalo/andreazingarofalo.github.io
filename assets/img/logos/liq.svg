@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="462" height="430" viewBox="94 94 462 430">
+<title>LIQ – Laboratoire d’Information Quantique</title>
+<defs><linearGradient id="gL" gradientUnits="userSpaceOnUse" x1="0" y1="107" x2="0" y2="383"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#b4b4de"/></linearGradient><linearGradient id="gR" gradientUnits="userSpaceOnUse" x1="0" y1="180" x2="0" y2="383"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#b4b4de"/></linearGradient><linearGradient id="gI" gradientUnits="userSpaceOnUse" x1="0" y1="215" x2="0" y2="350"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#b4b4de"/></linearGradient><linearGradient id="gT" gradientUnits="userSpaceOnUse" x1="0" y1="395" x2="0" y2="550"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#b4b4de"/></linearGradient><radialGradient id="gB" gradientUnits="userSpaceOnUse" cx="230" cy="149" r="50"><stop offset="0" stop-color="#b0b0da"/><stop offset="1" stop-color="#000"/></radialGradient></defs>
+<g id="shadow" transform="translate(5.5,5.5)" fill="#9c9c9c" fill-rule="evenodd" stroke-linejoin="round">
+  <g stroke="#9c9c9c" stroke-opacity=".18" stroke-width="12"><path d="M440,438 L494,414 C506,428 512,440 505,452 L474,507 C471,482 460,458 432,446 Z"/>
+<path d="M105,106 C140,104 165,125 165,160 L165,323 A61,59.5 0 0 0 226,382.5 L304.7,382.5 A122.5,122.5 0 1 1 411.5,445.0 L226,445.0 A121,122.0 0 0 1 105,323 Z M351.5,322.5 a60,60 0 1 0 120,0 a60,60 0 1 0 -120,0 Z"/>
+<path d="M203,229 C238,229 263,236 263,252 L263,349 C230,349 203,340 203,318 Z"/>
+<path d="M186.0,150.5 a46.5,46.5 0 1 0 93.0,0 a46.5,46.5 0 1 0 -93.0,0 Z"/></g>
+  <g stroke="#9c9c9c" stroke-opacity=".35" stroke-width="8"><path d="M440,438 L494,414 C506,428 512,440 505,452 L474,507 C471,482 460,458 432,446 Z"/>
+<path d="M105,106 C140,104 165,125 165,160 L165,323 A61,59.5 0 0 0 226,382.5 L304.7,382.5 A122.5,122.5 0 1 1 411.5,445.0 L226,445.0 A121,122.0 0 0 1 105,323 Z M351.5,322.5 a60,60 0 1 0 120,0 a60,60 0 1 0 -120,0 Z"/>
+<path d="M203,229 C238,229 263,236 263,252 L263,349 C230,349 203,340 203,318 Z"/>
+<path d="M186.0,150.5 a46.5,46.5 0 1 0 93.0,0 a46.5,46.5 0 1 0 -93.0,0 Z"/></g>
+  <g stroke="#9c9c9c" stroke-width="4"><path d="M440,438 L494,414 C506,428 512,440 505,452 L474,507 C471,482 460,458 432,446 Z"/>
+<path d="M105,106 C140,104 165,125 165,160 L165,323 A61,59.5 0 0 0 226,382.5 L304.7,382.5 A122.5,122.5 0 1 1 411.5,445.0 L226,445.0 A121,122.0 0 0 1 105,323 Z M351.5,322.5 a60,60 0 1 0 120,0 a60,60 0 1 0 -120,0 Z"/>
+<path d="M203,229 C238,229 263,236 263,252 L263,349 C230,349 203,340 203,318 Z"/>
+<path d="M186.0,150.5 a46.5,46.5 0 1 0 93.0,0 a46.5,46.5 0 1 0 -93.0,0 Z"/></g>
+</g>
+<g id="logo" stroke="#000" stroke-width="6" stroke-linejoin="round">
+  <path d="M440,438 L494,414 C506,428 512,440 505,452 L474,507 C471,482 460,458 432,446 Z" fill="url(#gT)"/>
+  <path d="M289.0,322.5 a122.5,122.5 0 1 0 245.0,0 a122.5,122.5 0 1 0 -245.0,0 Z M351.5,322.5 a60,60 0 1 0 120,0 a60,60 0 1 0 -120,0 Z" fill="url(#gR)" fill-rule="evenodd" stroke="none"/>
+  <path d="M105,106 C140,104 165,125 165,160 L165,323 A61,59.5 0 0 0 226,382.5 L411.5,382.5 L411.5,445.0 L226,445.0 A121,122.0 0 0 1 105,323 Z" fill="url(#gL)" stroke="none"/>
+  <path d="M105,106 C140,104 165,125 165,160 L165,323 A61,59.5 0 0 0 226,382.5 L304.7,382.5 A122.5,122.5 0 1 1 411.5,445.0 L226,445.0 A121,122.0 0 0 1 105,323 Z M351.5,322.5 a60,60 0 1 0 120,0 a60,60 0 1 0 -120,0 Z" fill="none" fill-rule="evenodd"/>
+  <path d="M304.7,382.5 L411.5,382.5" fill="none"/>
+  <path d="M203,229 C238,229 263,236 263,252 L263,349 C230,349 203,340 203,318 Z" fill="url(#gI)"/>
+  <circle cx="232.5" cy="150.5" r="46.5" fill="url(#gB)"/>
+</g>
+</svg>

@@ -4,7 +4,7 @@ permalink: /resources/
 title: Resources
 description: Books, lecture notes, software and blogs I keep going back to, mostly on quantum information.
 nav: true
-nav_order: 6
+nav_order: 7
 _styles: >
   article h3 {
     margin-top: 3.5rem;
@@ -15,10 +15,12 @@ _styles: >
   }
 ---
 
-### Quantum mechanics
+### Quantum mechanics and foundations
 
 - [Quantum Mechanics: A Modern Development](https://doi.org/10.1142/9038) by L. E. Ballentine<br>
   _My favourite graduate textbook, full of insights and unusual topics. Great if you like mathematical physics and foundations._
+- [Probabilistic Theories and Reconstructions of Quantum Theory](https://arxiv.org/abs/2011.01286) by M. P. Müller<br>
+  _Lecture notes on generalised probabilistic theories (GPTs), and a good place to start with them. The notes also show how to recover quantum theory from a few simple principles._
 
 ### Quantum information and computation
 

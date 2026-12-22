@@ -1,0 +1,59 @@
+{% comment %}
+  One experience or education entry, for both RenderCV and JSONResume data.
+  Expects `entry`, plus the parameters `title`, `organisation` and `subtitle`.
+  `entry.logos` lists file names in assets/img/logos.
+{% endcomment %}
+
+{% assign start_date = entry.start_date | default: entry.startDate | append: '' %}
+{% assign end_date = entry.end_date | default: entry.endDate | default: 'Present' | append: '' | capitalize %}
+{% if start_date.size == 7 %}
+  {% assign start_date = start_date | append: '-01' %}
+{% endif %}
+{% if end_date.size == 7 and end_date != 'Present' %}
+  {% assign end_date = end_date | append: '-01' %}
+{% endif %}
+{% if start_date.size == 10 %}
+  {% assign start_date = start_date | date: '%b %Y' %}
+{% endif %}
+{% if end_date.size == 10 %}
+  {% assign end_date = end_date | date: '%b %Y' %}
+{% endif %}
+
+<li class="cv-entry">
+  <div class="cv-logos">
+    {% for logo in entry.logos %}
+      <img src="{{ logo | prepend: '/assets/img/logos/' | relative_url }}" alt="">
+    {% endfor %}
+  </div>
+  <div class="cv-entry-text">
+    <h4>
+      {% if entry.url -%}
+        <a href="{{ entry.url }}">{{ include.title }}</a>
+      {%- else -%}
+        {{- include.title -}}
+      {%- endif %}
+    </h4>
+    {% if include.organisation %}
+      <p>{{ include.organisation }}</p>
+    {% endif %}
+    {% if include.subtitle %}
+      <p>{{ include.subtitle }}</p>
+    {% endif %}
+    <p class="cv-meta">
+      {% if start_date != '' %}{{ start_date }} - {{ end_date }}{% endif %}
+      {% if start_date != '' and entry.location %}·{% endif %}
+      {{ entry.location | replace: '<br>', ' and ' }}
+    </p>
+    {% if entry.summary %}{{ entry.summary | markdownify }}{% endif %}
+    {% if entry.courses or entry.highlights %}
+      <ul class="cv-details">
+        {% for item in entry.courses %}
+          <li>{{ item }}</li>
+        {% endfor %}
+        {% for item in entry.highlights %}
+          <li>{{ item | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  </div>
+</li>
