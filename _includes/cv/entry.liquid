@@ -40,6 +40,7 @@
       <p>{{ include.subtitle }}</p>
     {% endif %}
     <p class="cv-meta">
+      {{ entry.date }}
       {% if start_date != '' %}{{ start_date }} - {{ end_date }}{% endif %}
       {% if start_date != '' and entry.location %}·{% endif %}
       {{ entry.location | replace: '<br>', ' and ' }}

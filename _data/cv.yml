@@ -109,3 +109,37 @@ cv:
           - Derived multi-kink solutions of a generalized Fokker-Planck equation via Hirota's bilinear method
           - Wrote Mathematica scripts that generate soliton solutions symbolically
           - "Supervisor: Prof. L. Martina"
+
+    Awards:
+      - title: F.R.S.-FNRS Aspirant Fellowship
+        logos: [fnrs.svg]
+        awarder: Fund for Scientific Research (F.R.S.-FNRS), Belgium
+        date: 2026
+        highlights:
+          - "Full funding for my PhD (acceptance rate below 20%)"
+
+      - title: Giulio Soliani Prize
+        logos: [unisalento.svg]
+        awarder: University of Salento
+        date: 2026
+        highlights:
+          - "Best Master's thesis of 2025 in Theoretical Physics, Mathematical Physics and Biomathematics"
+
+      - title: Nova 111 Student List
+        logos: [nova.svg]
+        awarder: Nova Talent
+        date: 2026
+        highlights:
+          - "One of 111 students selected in Italy from 1,870 applicants, in the Mathematics, Data Analytics & Physics category"
+
+      - title: Top 100 STEM Graduates in Italy
+        logos: [almalaurea.png]
+        awarder: AlmaLaurea
+        date: 2025
+
+      - title: Research & Innovation Grant
+        logos: [isufi.svg]
+        awarder: Advanced School ISUFI
+        date: 2025
+        highlights:
+          - "€5,000 for international research mobility"

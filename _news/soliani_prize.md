@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Awarded the Soliani Prize of the University of Salento for my Master's thesis.
+Awarded the Giulio Soliani Prize of the University of Salento for my Master's thesis.
