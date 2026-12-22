@@ -23,7 +23,55 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{
+        },{id: "nav-projects",
+          title: "Projects",
+          description: "Selected research projects.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
+        },{id: "nav-outreach",
+          title: "Outreach",
+          description: "Talks, articles and a school project, alongside my research.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/outreach/";
+          },
+        },{id: "nav-resources",
+          title: "Resources",
+          description: "Books, lecture notes, software and blogs I keep going back to, mostly on quantum information.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/resources/";
+          },
+        },{id: "news-presented-a-poster-at-yqis-2026-in-vienna-reducing-trial-counts-in-photonic-bell-tests",
+          title: 'Presented a poster at YQIS 2026 in Vienna: “Reducing trial counts in photonic...',
+          description: "",
+          section: "News",},{id: "news-started-an-f-r-s-fnrs-research-fellowship-and-a-cotutelle-with-université-paris-saclay",
+          title: 'Started an F.R.S.-FNRS Research Fellowship and a cotutelle with Université Paris-Saclay.',
+          description: "",
+          section: "News",},{id: "news-new-preprint-on-arxiv-all-bell-inequalities-with-a-quantum-advantage-in-the-minimal-scenario-are-self-testing",
+          title: 'New preprint on arXiv: All Bell inequalities with a quantum advantage in the...',
+          description: "",
+          section: "News",},{id: "news-awarded-the-soliani-prize-of-the-university-of-salento-for-my-master-s-thesis",
+          title: 'Awarded the Soliani Prize of the University of Salento for my Master’s thesis....',
+          description: "",
+          section: "News",},{id: "projects-integrability-properties-and-multi-kink-solutions-of-a-generalised-fokker-planck-equation",
+          title: 'Integrability properties and multi-kink solutions of a generalised Fokker-Planck equation',
+          description: "This nonlinear PDE was introduced to describe fluids deviating from the van der Waals equation of state, and it can be linearised via a Cole-Hopf transformation. Using a variant of the Hirota bilinear method, I found soliton solutions made of many kinks. When the viscosity is small, the kinks are shock waves that merge and split like particles, and their total mass and momentum are conserved. We also found Bäcklund transformations, which add new travelling components to a known solution. The image shows two solitons colliding, with smaller ones in between.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fokker-planck-multi-kinks/";
+            },},{id: "projects-self-tests-in-the-minimal-scenario",
+          title: 'Self-tests in the minimal scenario',
+          description: "Which quantum correlations maximise a given Bell inequality, and which inequalities single out a given correlation? In the simplest Bell scenario, we show that every inequality with a quantum advantage is maximised by exactly one correlation, so it self-tests the underlying state and measurements. Conversely, a nonlocal extremal correlation can maximise at most a two-dimensional family of inequalities. For a family of partially entangled qubit states, these families are polygons, shown here as the entanglement varies.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/minimal-scenario-self-tests/";
+            },},{id: "projects-orthogonal-faces-in-the-chsh-scenario",
+          title: 'Orthogonal faces in the CHSH scenario',
+          description: "In my Master&#39;s thesis I looked at quantum correlations from the dual side: I fixed a correlation and asked which Bell inequalities it maximises. For the Tsirelson point, which gives the largest quantum violation of CHSH, these inequalities form an octagon. I then studied, analytically and numerically, how the octagon deforms when the two qubits are only partially entangled. The first part is an introduction to Bell nonlocality and self-testing, written for students. The image shows a slice of the local \(\mathcal{L}\), quantum \(\mathcal{Q}\) and no-signalling \(\mathcal{NS}\) sets.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/orthogonal-faces-chsh/";
+            },},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
@@ -36,6 +84,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://www.linkedin.com/in/andrea-zingarofalo", "_blank");
+        },
+      },{
+        id: 'social-bluesky',
+        title: 'Bluesky',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://bsky.app/profile/andreazingarofalo.github.io", "_blank");
         },
       },{
         id: 'social-github',
