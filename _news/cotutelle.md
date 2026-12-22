@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started my cotutelle with Université Paris-Saclay.
+Started an F.R.S.-FNRS Research Fellowship and a cotutelle with Université Paris-Saclay.

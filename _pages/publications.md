@@ -22,8 +22,4 @@ nav_order: 3
 <h2>Dissertations</h2>
 {% bibliography -q @*[category=dissertation] --group_by none %}
 
-<div style="margin-top: 3rem;"></div>
-<h2>Outreach</h2>
-{% bibliography -q @*[category=outreach] --group_by none %}
-
 </div>

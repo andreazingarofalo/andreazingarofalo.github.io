@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: Selected research projects, each with a short summary.
+description: Selected research projects.
 nav: true
 nav_order: 4
 horizontal: true

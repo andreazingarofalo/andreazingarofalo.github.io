@@ -77,8 +77,8 @@ cv:
         end_date: present
         location: Remote
         highlights:
-          - Contributed to training and evaluation of AI models by providing expert-level physics supervision and structured feedback
-          - Analyzed model outputs to identify systematic failure modes and guide iterative model refinement
+          - Train and evaluate AI models on physics, with written feedback on their answers
+          - Look for recurring mistakes in the outputs, so that the models can be improved
 
       - company: "Institut de Physique Théorique - CEA Paris-Saclay"
         position: Research Intern
@@ -86,8 +86,8 @@ cv:
         end_date: 2025-07
         location: Paris, France
         highlights:
-          - Derived analytically new Bell inequalities for partially entangled states
-          - Implemented SDP relaxations to numerically estimate quantum bounds of Bell inequalities via the Navascués-Pironio-Acín hierarchy
+          - Derived new Bell inequalities analytically for partially entangled states
+          - Computed quantum bounds of Bell inequalities numerically with the Navascués-Pironio-Acín hierarchy
           - "Supervisor: Prof. J.-D. Bancal"
 
       - company: "Mathematical Physics Group - University of Salento"
@@ -97,5 +97,5 @@ cv:
         location: Lecce, Italy
         highlights:
           - Derived multi-kink solutions of a generalized Fokker-Planck equation via Hirota's bilinear method
-          - Developed automated Mathematica scripts for symbolic generation of soliton solutions
+          - Wrote Mathematica scripts that generate soliton solutions symbolically
           - "Supervisor: Prof. L. Martina"
