@@ -124,6 +124,25 @@ ul.task-list input[type="checkbox"] {
 
 // Projects
 
+.home-news {
+  max-width: 36rem;
+  margin: 2rem auto;
+
+  h2 {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  table th,
+  table td {
+    font-size: 0.9rem;
+  }
+
+  table th {
+    white-space: nowrap;
+  }
+}
+
 .projects {
   a {
     text-decoration: none;
@@ -138,6 +157,32 @@ ul.task-list input[type="checkbox"] {
   .card {
     img {
       width: 100%;
+    }
+
+    // The figures have a white background, so a white panel fills the card's full height
+    .project-image {
+      display: flex;
+      align-items: center;
+      background-color: #fff;
+      border-radius: inherit;
+
+      figure {
+        width: 100%;
+        margin: 0;
+      }
+    }
+
+    .icon i {
+      font-size: 1.75rem;
+    }
+
+    h3.card-title {
+      font-size: 1.3rem;
+    }
+
+    .card-text {
+      font-size: 0.95rem;
+      color: var(--global-text-color);
     }
   }
 
