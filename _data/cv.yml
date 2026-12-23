@@ -115,31 +115,46 @@ cv:
         logos: [fnrs.svg]
         awarder: Fund for Scientific Research (F.R.S.-FNRS), Belgium
         date: 2026
-        highlights:
-          - "Full funding for my PhD (acceptance rate below 20%)"
+        summary: "Full funding for my PhD (acceptance rate below 20%)"
+
+      - title: ADI Cotutelle Doctoral Fund
+        logos: [paris-saclay.svg]
+        awarder: Université Paris-Saclay
+        date: 2026
+        summary: "Awarded doctoral funding for my cotutelle, declined in favour of the F.R.S.-FNRS fellowship"
 
       - title: Giulio Soliani Prize
         logos: [unisalento.svg]
         awarder: University of Salento
         date: 2026
-        highlights:
-          - "Best Master's thesis of 2025 in Theoretical Physics, Mathematical Physics and Biomathematics"
+        summary: "Awarded €1,500 (gross) for the best Master's thesis of 2025 in Theoretical Physics, Mathematical Physics and Biomathematics"
 
       - title: Nova 111 Student List
         logos: [nova.svg]
         awarder: Nova Talent
         date: 2026
-        highlights:
-          - "One of 111 students selected in Italy from 1,870 applicants, in the Mathematics, Data Analytics & Physics category"
+        summary: "One of 111 students selected in Italy from 1,870 applicants, in the Mathematics, Data Analytics & Physics category"
 
       - title: Top 100 STEM Graduates in Italy
         logos: [almalaurea.png]
-        awarder: AlmaLaurea
+        awarder: AlmaLaurea (Italian interuniversity consortium)
         date: 2025
+        summary: "One of 100 STEM graduates shortlisted nationwide for a recruiting event with leading tech companies"
 
       - title: Research & Innovation Grant
         logos: [isufi.svg]
         awarder: Advanced School ISUFI
         date: 2025
-        highlights:
-          - "€5,000 for international research mobility"
+        summary: "Awarded €5,000 for international research mobility, for my Master's thesis at IPhT (CEA Paris-Saclay)"
+
+      - title: ISUFI Scholarship
+        logos: [isufi.svg]
+        awarder: Advanced School ISUFI
+        date: 2020
+        summary: "Awarded a stipend and full accommodation for academic excellence"
+
+      - title: Italian Astronomy Olympiads, National Finalist
+        logos: [inaf.png]
+        awarder: Italian Astronomical Society (SAIt) and National Institute for Astrophysics (INAF)
+        date: 2018
+        summary: "One of 30 Senior finalists, from over 6,700 participants"
