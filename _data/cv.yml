@@ -82,11 +82,11 @@ cv:
         logos: [mindrift.png]
         position: AI Model Training Specialist (Physics)
         start_date: 2025-11
-        end_date: present
+        end_date: 2026-09
         location: Remote
         highlights:
-          - Train and evaluate AI models on physics, with written feedback on their answers
-          - Look for recurring mistakes in the outputs, so that the models can be improved
+          - Trained and evaluated AI models on physics, with written feedback on their answers
+          - Looked for recurring mistakes in the outputs, so that the models could be improved
 
       - company: "Institut de Physique Théorique - CEA Paris-Saclay"
         logos: [ipht.png]

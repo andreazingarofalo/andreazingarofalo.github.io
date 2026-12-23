@@ -22,7 +22,13 @@
 <li class="cv-entry">
   <div class="cv-logos">
     {% for logo in entry.logos %}
-      <img src="{{ logo | prepend: '/assets/img/logos/' | relative_url }}" alt="">
+      <img
+        src="{{ logo | prepend: '/assets/img/logos/' | relative_url }}"
+        alt=""
+        {% if 'ulb.svg mindrift.png nova.svg' contains logo %}
+          class="cv-logo-full"
+        {% endif %}
+      >
     {% endfor %}
   </div>
   <div class="cv-entry-text">

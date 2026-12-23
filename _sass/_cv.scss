@@ -259,6 +259,12 @@ ul.timeline li::before {
     background-color: #fff;
     border: 1px solid var(--global-divider-color);
     border-radius: 0.35rem;
+
+    // logos with their own coloured background fill the whole tile
+    &.cv-logo-full {
+      padding: 0;
+      border: 0;
+    }
   }
 }
 
