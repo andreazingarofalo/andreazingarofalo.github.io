@@ -51,6 +51,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/resources/";
           },
+        },{id: "nav-playground",
+          title: "Playground",
+          description: "Interactive pages about quantum physics. They run in your browser.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/playground/";
+          },
         },{id: "news-presented-a-poster-at-yqis-2026-in-vienna-reducing-trial-counts-in-photonic-bell-tests",
           title: 'Presented a poster at YQIS 2026 in Vienna: “Reducing trial counts in photonic...',
           description: "",
