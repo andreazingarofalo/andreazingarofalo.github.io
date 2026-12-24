@@ -5,6 +5,7 @@ window.MathJax = {
       ["$", "$"],
       ["\\(", "\\)"],
     ],
+    macros: { coloneqq: "\\mathrel{\\vcenter{:}}=" },
   },
   options: {
     renderActions: {

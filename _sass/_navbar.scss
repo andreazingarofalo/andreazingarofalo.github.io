@@ -62,6 +62,13 @@
   .navbar-nav .nav-item .nav-link {
     color: var(--global-text-color);
 
+    // The whole menu still fits on a tablet
+    @media (min-width: 768px) and (max-width: 830px) {
+      padding-right: 0.15rem;
+      padding-left: 0.15rem;
+      font-size: 0.95rem;
+    }
+
     &:hover {
       color: var(--global-hover-color);
     }

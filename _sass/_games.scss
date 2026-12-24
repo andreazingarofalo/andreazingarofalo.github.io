@@ -1,0 +1,405 @@
+/*******************************************************************************
+ * Interactive pages (/playground/)
+ ******************************************************************************/
+
+.game {
+  --local: #e5484d;
+  --quantum: #4f7fd6;
+  --beyond: #d98324;
+  --good: #31956a;
+
+  margin: 1.5rem 0;
+  scroll-margin-top: 5rem;
+
+  h2 {
+    margin: 0 0 0.4rem;
+    font-size: 1.35rem;
+  }
+
+  p {
+    margin-bottom: 0.7rem;
+  }
+
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  svg text {
+    fill: var(--global-text-color);
+    font-size: 13px;
+  }
+}
+
+.game-panel {
+  margin-bottom: 1rem;
+  padding: 1.1rem 1.2rem;
+  background-color: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.6rem;
+}
+
+.game-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.game-cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+
+.game-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.game button {
+  min-height: 2.5rem;
+  padding: 0.35rem 0.9rem;
+  color: var(--global-text-color);
+  background: transparent;
+  border: 1px solid var(--global-text-color-light);
+  border-radius: 0.4rem;
+
+  &:hover:not(:disabled) {
+    border-color: var(--global-theme-color);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    cursor: default;
+    opacity: 0.45;
+  }
+
+  &.is-main {
+    color: var(--global-bg-color);
+    font-weight: 700;
+    background: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
+
+  &.is-on {
+    border-color: var(--global-theme-color);
+    box-shadow: inset 0 0 0 1px var(--global-theme-color);
+    font-weight: 700;
+  }
+}
+
+.game-note {
+  color: var(--global-text-color-light);
+  font-size: 0.9rem;
+}
+
+.game-verdict {
+  padding: 0.7rem 0.9rem;
+  border-left: 4px solid var(--beyond);
+
+  &.is-good {
+    border-color: var(--good);
+  }
+
+  &.is-bad {
+    border-color: var(--local);
+  }
+}
+
+.game-big {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.game-mono {
+  overflow: hidden;
+  font-family: monospace;
+  white-space: nowrap;
+}
+
+/* The proofs after the page */
+.game + details > summary {
+  margin-bottom: 0.6rem;
+}
+
+/* Introduction to Measurement-Based Quantum Computation */
+.mbqc-site,
+.mbqc-input,
+.mbqc-fix,
+.mbqc-link {
+  cursor: pointer;
+
+  &:focus {
+    outline: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+  }
+}
+
+/* States are set like in a paper: a few letters of Latin Modern Math. No root sign: it hangs below the line.
+   ket.woff is a reduced copy, renamed. The full font is at https://www.gust.org.pl/projects/e-foundry/lm-math, under the GUST Font License (LPPL). */
+@font-face {
+  font-family: "Ket";
+  src: url("../fonts/ket.woff") format("woff");
+  font-display: swap;
+}
+
+.mbqc-math {
+  white-space: nowrap;
+  color: inherit;
+  font-size: 1.25em;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.game-steps .mbqc-math,
+.game h2 .mbqc-math {
+  font-size: 1.1em; // next to capitals only
+}
+
+.mbqc-math,
+.game svg .mbqc-ket,
+.game svg .mbqc-op {
+  font-family: "Ket", "STIX Two Math", "Cambria Math", serif;
+}
+
+.game svg .mbqc-ket {
+  font-size: 20px;
+}
+
+.game svg .mbqc-op {
+  font-size: 1.2em;
+  font-weight: 400;
+}
+
+.mbqc-circuit svg {
+  margin: 0 auto;
+  user-select: none; // so that dragging the blue line does not select the text
+}
+
+/* The blue line, and the state of the wires there */
+.mbqc-probe {
+  cursor: ew-resize;
+  touch-action: none;
+
+  &:focus {
+    outline: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+  }
+}
+
+.mbqc-at {
+  margin-bottom: 0.6rem;
+  text-align: center;
+
+  small {
+    color: var(--global-text-color-light);
+  }
+
+  p {
+    height: 2rem;
+    margin: 0;
+    line-height: 2rem;
+
+    @media (max-width: 767px) {
+      height: 4rem; // room for two lines, so nothing moves
+    }
+  }
+}
+
+.mbqc-goal {
+  > :first-child {
+    margin: 0.5rem 0 1rem;
+  }
+}
+
+/* Both panels share the same rows, so pictures and texts are level */
+.mbqc-pair {
+  row-gap: 0;
+
+  > .game-panel {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 5;
+  }
+
+  .mbqc-circuit {
+    align-self: center;
+    margin: 0.5rem 0;
+  }
+}
+
+/* The Measure button stays at the bottom right of its panel */
+.mbqc-board > button {
+  align-self: end;
+  justify-self: end;
+}
+
+/* Versions of a message on top of each other: the place is as tall as the longest one */
+.mbqc-stack {
+  display: grid;
+  align-items: start;
+
+  > div {
+    grid-area: 1 / 1;
+    min-width: 0;
+  }
+
+  p {
+    margin-bottom: 0.6rem;
+  }
+}
+
+.game .is-hidden {
+  visibility: hidden;
+}
+
+// A state called psi in the circuit above, written out
+.mbqc-psi {
+  margin: 0;
+  line-height: 2.4rem;
+  text-align: center;
+}
+
+.mbqc-output {
+  height: 2rem;
+  margin: 0 0 0.4rem;
+  line-height: 2rem;
+  text-align: center;
+
+  @media (max-width: 767px) {
+    height: 4rem; // room for two lines, so nothing moves
+  }
+}
+
+/* What the level showed, then the way on */
+.mbqc-next {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+
+  p {
+    margin: 0;
+  }
+
+  button {
+    align-self: flex-end;
+  }
+}
+
+.mbqc-in {
+  color: var(--quantum);
+}
+
+.mbqc-yes {
+  color: var(--good);
+}
+
+.mbqc-lost {
+  color: var(--local);
+}
+
+.mbqc-cut {
+  color: var(--beyond);
+}
+
+/* Tab 0: the four states and the three gates, centred under the text */
+.mbqc-states {
+  height: 7rem; // that of the two rows of fractions, so nothing moves when they load
+  margin: 1.2rem 0;
+  visibility: hidden; // the TeX source, until MathJax has set it
+
+  @media (max-width: 576px) {
+    font-size: 0.84em; // two formulas side by side fit on a phone
+  }
+
+  > * {
+    visibility: visible;
+  }
+}
+
+.mbqc-gates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  justify-content: center;
+
+  > * {
+    flex: 0 0 200px;
+  }
+}
+
+.mbqc-states.is-short {
+  height: 4.2rem;
+}
+
+.mbqc-clusters > * {
+  flex: 0 1 300px;
+  text-align: center;
+}
+
+/* Tab 0: each symbol on the cluster, in the circuit, and in words */
+.mbqc-key-row {
+  align-items: center;
+  border-top: 1px solid var(--global-divider-color);
+  display: grid;
+  gap: 0.5rem 1.5rem;
+  grid-template-columns: 10rem 14rem minmax(0, 1fr);
+  padding: 0.6rem 0;
+
+  > strong {
+    text-align: center;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  @media (max-width: 767px) {
+    gap: 0.5rem 1rem;
+    grid-template-columns: 5fr 7fr;
+
+    p {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+/* The list of pages */
+.game-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+
+  a {
+    display: block;
+    height: 100%;
+    color: var(--global-text-color);
+    text-decoration: none;
+
+    &:hover {
+      border-color: var(--global-theme-color);
+    }
+  }
+
+  h2 {
+    color: var(--global-theme-color);
+    font-size: 1.25rem;
+  }
+}
