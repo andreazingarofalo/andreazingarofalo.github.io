@@ -298,6 +298,14 @@
     src="https://openpanel.dev/op1.js"
   ></script>
 {% endif %}
+{% if site.goatcounter_analytics %}
+  <!-- GoatCounter: no cookies, so no consent dialog -->
+  <script
+    async
+    src="https://gc.zgo.at/count.js"
+    data-goatcounter="https://{{ site.goatcounter_analytics }}.goatcounter.com/count"
+  ></script>
+{% endif %}
 
 {% if site.enable_progressbar %}
   <!-- Scrolling Progress Bar -->
