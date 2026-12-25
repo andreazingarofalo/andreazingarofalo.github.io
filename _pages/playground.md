@@ -2,7 +2,7 @@
 layout: page
 permalink: /playground/
 title: Playground
-description: Interactive pages about quantum physics. They run in your browser.
+description: Interactive pages about quantum physics.
 nav: true
 nav_order: 8
 ---
