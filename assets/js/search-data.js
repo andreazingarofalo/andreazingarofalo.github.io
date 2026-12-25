@@ -53,7 +53,7 @@ ninja.data = [{
           },
         },{id: "nav-playground",
           title: "Playground",
-          description: "Interactive pages about quantum physics. They run in your browser.",
+          description: "Interactive pages about quantum physics.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/playground/";
